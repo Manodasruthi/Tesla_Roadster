@@ -1,0 +1,15 @@
+{
+  "name": "roadster-open-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roadster Open World — City Edition static web server",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -e \"const fs=require('fs');if(!fs.existsSync('Roadster_Open_World_Unity_Bundle/Roadster_Open_World_Game/dist/index.html')){process.exit(1);}console.log('Static bundle verified');\"",
+    "lint": "node -c server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
